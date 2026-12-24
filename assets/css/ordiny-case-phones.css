@@ -1,0 +1,119 @@
+/* Scoped device mockup used only by the Ordiny case. */
+.case-iphone-figure {
+  width:100%;
+  max-width:414px;
+  min-width:0;
+  margin:0 auto;
+}
+.case-iphone {
+  position:relative;
+  width:100%;
+  aspect-ratio:414 / 868;
+  border-radius:13% / 6.2%;
+  background:linear-gradient(115deg,#6a6b70 0%,#242529 12%,#0f1013 49%,#292a2e 86%,#696a6f 100%);
+  box-shadow:inset 0 0 0 1px #777a80,inset 0 0 0 4px #202125,0 18px 36px rgba(16,17,20,.13);
+  isolation:isolate;
+}
+.case-iphone::after {
+  content:"";
+  position:absolute;
+  inset:1.05% 2.2%;
+  border-radius:11.5% / 5.4%;
+  background:#08090a;
+  z-index:0;
+}
+.case-iphone__screen {
+  position:absolute;
+  inset:1.3825% 2.89855%;
+  border-radius:11% / 5.1%;
+  overflow:hidden;
+  display:grid;
+  grid-template-rows:44fr 780fr 20fr;
+  background:var(--case-phone-bg,#fff);
+  z-index:1;
+}
+.case-iphone__screen>svg {
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:0;
+  color:#141416;
+}
+.case-iphone__screen>img {
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:0;
+  object-fit:contain;
+  border-radius:0!important;
+}
+.case-iphone__button {
+  position:absolute;
+  width:1.35%;
+  background:linear-gradient(90deg,#5d5f64,#222428);
+  border-radius:3px;
+  z-index:-1;
+}
+.case-iphone__button--silent {left:-.75%;top:15%;height:3.5%;}
+.case-iphone__button--volume-up {left:-.75%;top:20.5%;height:6.5%;}
+.case-iphone__button--volume-down {left:-.75%;top:28.2%;height:6.5%;}
+.case-iphone__button--power {right:-.75%;top:24.5%;height:10.5%;}
+.case-iphone-figure figcaption {margin-top:14px;}
+
+/* The original 390 × 844 prototype already includes its status bar. */
+.case-iphone {max-width:414px;}
+.case-iphone__screen--native {display:block;}
+.case-iphone__screen--native .native-art {
+  position:absolute!important;
+  display:block;
+  inset:0;
+  width:100%!important;
+  height:100%!important;
+  max-width:none!important;
+  border:0;
+  border-radius:0!important;
+  aspect-ratio:390/844!important;
+}
+.case-iphone__screen--native::before {
+  content:"";
+  position:absolute;
+  top:.65%;
+  left:34.1%;
+  width:31.8%;
+  height:2.65%;
+  background:#08090a;
+  box-shadow:inset -2px 0 4px #202329;
+  border-radius:999px;
+  z-index:2;
+  pointer-events:none;
+}
+.case-iphone__screen--native::after {
+  content:"";
+  position:absolute;
+  bottom:.65%;
+  left:32.56%;
+  width:34.88%;
+  height:.55%;
+  border-radius:999px;
+  background:var(--case-phone-home,#141416);
+  z-index:2;
+  pointer-events:none;
+}
+.cash-native:has(.case-iphone) figcaption,.sandfit-screen:has(.case-iphone) figcaption {
+  width:100%;
+  max-width:414px;
+  align-self:center;
+}
+
+/* Keep paired flows grouped, with the same measured gap as the Ordiny case. */
+.cash-screen-grid-two,.sandfit-screen-grid {
+  width:100%;
+  max-width:860px;
+  margin-inline:auto;
+  gap:32px;
+}
+@media(min-width:1200px){.cash-screen-grid-three{gap:32px}}
+@media(min-width:768px) and (max-width:1050px){
+  .cash-screen-grid-three{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;max-width:860px;margin-inline:auto}
+  .cash-screen-grid-three>figure:last-child{grid-column:1/-1;justify-self:center;width:100%;max-width:calc((100% - 32px)/2)}
+}

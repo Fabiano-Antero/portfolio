@@ -1,0 +1,24 @@
+/* Front-facing MacBook Pro device, proportional display and chassis. */
+.case-macbook {width:100%;max-width:1080px;margin-inline:auto;min-width:0;position:relative;container-type:inline-size;isolation:isolate;padding-bottom:1.1%;}
+.case-macbook__lid {width:91%;margin-inline:auto;padding:1.65% 1.28% 1.7%;border-radius:2.1% / 3%;background:linear-gradient(155deg,#62666d 0%,#23252b 9%,#111215 51%,#202228 91%,#747780 100%);box-shadow:inset 0 0 0 1px #64676e,0 7px 24px #10111416;position:relative;}
+.case-macbook__screen {width:100%;aspect-ratio:16/10;position:relative;background:#f1f4f9;overflow:hidden;border-radius:.65% / 1%;box-shadow:0 0 0 .32cqw #0b0c0f;display:grid;place-items:center;}
+.case-macbook__screen>img {width:100%!important;height:100%!important;max-width:none!important;object-fit:contain!important;display:block!important;border-radius:0!important;position:absolute;inset:0;}
+.case-macbook__camera {position:absolute;top:.57%;left:49.65%;width:.7%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 40%,#394455 8%,#191c22 37%,#0b0d10 70%);box-shadow:0 0 0 .12cqw #25282d;}
+.case-macbook__base {position:relative;width:100%;height:2.4cqw;margin-top:-.15%;border-radius:0 0 48% 48% / 0 0 65% 65%;background:linear-gradient(180deg,#b3b6bd 0%,#81858e 23%,#a6a9b0 40%,#72757e 60%,#44474f 92%);box-shadow:0 1.0cqw 1.5cqw -.55cqw #10111445;}
+.case-macbook__base:before {content:"";position:absolute;inset:0 0 auto;height:24%;background:linear-gradient(90deg,#81858e,#c9cbd1 7%,#a5a8b0 50%,#c9cbd1 93%,#81858e);border-radius:999px;}
+.case-macbook__base>span {position:absolute;width:13%;height:39%;left:43.5%;top:0;border-radius:0 0 1cqw 1cqw;background:linear-gradient(180deg,#62656e,#9598a0);}
+.case-macbook-figure {min-width:0;max-width:1080px;margin-inline:auto;width:100%;}
+.case-macbook-figure figcaption {margin-top:14px;}
+/* Keep the existing browser's content and scale, within the laptop display. */
+.case-macbook__browser {position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden;background:#f8faff;}
+.case-macbook__browser .aqui-browser-bar {min-height:0!important;height:auto!important;flex:0 0 4%;padding:0 1.5%!important;gap:1.4%!important;border:0;border-radius:0;background:#eceef2;overflow:hidden;}
+.case-macbook__browser .aqui-browser-bar>p,.case-macbook__browser .aqui-browser-bar>span {color:#535962;font-size:1cqw!important;line-height:1.2!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;}
+.case-macbook__browser .aqui-browser-stage {flex:1;min-height:0;aspect-ratio:auto;border-radius:0;}
+.case-macbook__browser .aqui-browser-stage iframe {height:945px;}
+.aqui-browser:has(.case-macbook) {max-width:1080px;width:100%;margin-inline:auto;}
+/* Preserve the project's existing collection tile ratio. */
+.collection-grid .collection-cover-aqui:has(.case-macbook) {display:grid;place-items:center;background:#dce5ee;}
+.collection-cover-aqui .case-macbook--cover {width:79%;max-width:none;pointer-events:none;}
+/* Show full-width detail when the source is a dense desktop dashboard. */
+#gestao-financeira .two-columns:has(>.case-macbook-figure) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start;}
+@media(max-width:767px){#gestao-financeira .two-columns:has(>.case-macbook-figure){grid-template-columns:minmax(0,1fr);gap:22px;}.case-macbook-figure figcaption{margin-top:10px;}}

@@ -1,0 +1,11 @@
+// Shared, responsive iPhone presentation shell. App content is preserved inside the display.
+const buttons=`<span class="case-iphone__button case-iphone__button--silent" aria-hidden="true"></span><span class="case-iphone__button case-iphone__button--volume-up" aria-hidden="true"></span><span class="case-iphone__button case-iphone__button--volume-down" aria-hidden="true"></span><span class="case-iphone__button case-iphone__button--power" aria-hidden="true"></span>`;
+const status=`<svg viewBox="0 0 390 44" aria-hidden="true" focusable="false"><text x="34" y="28" fill="currentColor" font-family="Arial, sans-serif" font-size="15" font-weight="600">9:41</text><rect x="133" y="8" width="124" height="30" rx="15" fill="#090a0c"/><circle cx="245" cy="23" r="4.2" fill="#1c2331"/><circle cx="245" cy="23" r="1.7" fill="#344466"/><g fill="currentColor"><rect x="300" y="24" width="3.5" height="5" rx="1"/><rect x="305.5" y="21" width="3.5" height="8" rx="1"/><rect x="311" y="18" width="3.5" height="11" rx="1"/><rect x="316.5" y="15" width="3.5" height="14" rx="1"/></g><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"><path d="M324 19q7-6 14 0m-11 3q4-3 8 0m-6 3q2-1.5 4 0"/><rect x="343" y="17" width="22" height="12" rx="3"/><path d="M367 21v4"/></g><circle cx="331" cy="28" r="1" fill="currentColor"/><rect x="345.5" y="19.5" width="17" height="7" rx="1.3" fill="currentColor"/></svg>`;
+function frame(content,{native=false,bg='#FFFFFF',bottom=bg,homeInk='#141416'}={}){
+ const screen=native?content:status+content+'<svg viewBox="0 0 390 20" style="background:'+bottom+'" aria-hidden="true" focusable="false"><rect x="127" y="8" width="136" height="5" rx="2.5" fill="#141416"/></svg>';
+ return '<div class="case-iphone" style="--case-phone-bg:'+bg+';--case-phone-home:'+homeInk+'">'+buttons+'<div class="case-iphone__screen'+(native?' case-iphone__screen--native':'')+'">'+screen+'</div></div>';
+}
+function screenshotFigure(src,label,bg='#FFFFFF',bottom=bg,extraStyle=''){
+ return '<figure class="case-iphone-figure reveal"'+(extraStyle?' style="'+extraStyle+'"':'')+'>'+frame('<img src="assets/img/'+src+'" alt="'+label+'" width="390" height="780" loading="lazy">',{bg,bottom})+'<figcaption>'+label+'</figcaption></figure>';
+}
+module.exports={frame,screenshotFigure};

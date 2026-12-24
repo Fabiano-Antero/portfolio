@@ -27,6 +27,11 @@ const drawings={
  aplicacao:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-8 8 4-4m-4 0h4v4M6 6.5h.01m3 0h.01"/>'
 };
 drawings.encerramento=drawings.entrega;
+drawings['experiencia-cliente']=drawings.perfil;
+drawings['ody-assistente']='<path d="M13 18H7l-4 3V8a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v4M7 9h1m4 0h1"/><path d="m18 12 1.5 3.5 3.5 1.5-3.5 1.5L18 22l-1.5-3.5L13 17l3.5-1.5L18 12Z"/>';
+drawings['gestao-financeira']='<rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 10h18m-14 4h3m-3 3h5m4-3h2"/>';
+drawings.relatorios='<path d="M3 3v18h18M7 17v-4m5 4V9m5 8V6"/><path d="m6 10 5-4 4 1 5-4"/>';
+
 module.exports=(href,label)=>{
  const id=href.replace(/^#/,'');
  if(!drawings[id])throw new Error('Unknown case chapter: '+id);
