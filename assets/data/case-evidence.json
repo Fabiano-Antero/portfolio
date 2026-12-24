@@ -41,14 +41,14 @@
         "ENTREGA"
       ],
       "title": [
-        "Plataforma em homologação.",
-        "Platform in staging.",
-        "Plataforma en pruebas."
+        "Produto em produção.",
+        "Live product.",
+        "Producto en producción."
       ],
       "text": [
-        "Interface, regras de negócio e integrações conectadas em ambiente de homologação. O produto continua em desenvolvimento.",
-        "Interface, business rules and integrations connected in a staging environment. The product is still in development.",
-        "Interfaz, reglas de negocio e integraciones conectadas en un entorno de pruebas. El producto sigue en desarrollo."
+        "Produto lançado, com interface, regras de negócio e integrações implementadas. O acompanhamento de resultados comerciais continua sendo uma próxima etapa.",
+        "Launched product with implemented interfaces, business rules and integrations. Tracking commercial outcomes remains a next step.",
+        "Producto lanzado con interfaces, reglas de negocio e integraciones implementadas. El seguimiento de resultados comerciales sigue siendo una próxima etapa."
       ]
     }
   ],

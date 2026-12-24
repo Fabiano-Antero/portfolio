@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-16",
+  "updatedAt": "2026-12-23",
   "profile": {
     "name": "Fabiano Antero da Silva",
     "publicName": "Fabiano Antero",
@@ -27,7 +27,7 @@
   ],
   "rules": {
     "unknown": "Não inventar informações ausentes",
-    "projectResults": "Ordiny está em desenvolvimento; Cash Advance é um estudo e protótipo, sem resultados comerciais comprovados",
+    "projectResults": "Ordiny está publicada em produção; resultados comerciais não comprovados. Cash Advance é um estudo e protótipo, sem resultados comerciais comprovados.",
     "dates": "A correção do Fabiano sobre Dadoteca prevalece sobre o campo Atual do currículo"
   },
   "topics": [
@@ -373,9 +373,9 @@
         "citas"
       ],
       "answer": {
-        "pt": "A Ordiny é meu projeto pessoal de SaaS para serviços agendados. Projetei e desenvolvi produto, UX/UI, front-end, back-end, arquitetura e infraestrutura. Ela conecta reserva, agenda, clientes, profissionais, pagamentos e WhatsApp, usando as mesmas regras de disponibilidade no painel, link público e conversa. Está em desenvolvimento e homologação; os benefícios ainda precisam ser medidos em uso real.",
-        "en": "Ordiny is my personal SaaS project for appointment-based services. I designed and developed the product, UX/UI, front-end, back-end, architecture and infrastructure. It connects bookings, calendars, customers, professionals, payments and WhatsApp, with shared availability rules across the dashboard, public link and conversation. It is under development and staging; benefits still need to be measured in real use.",
-        "es": "Ordiny es mi proyecto personal de SaaS para servicios con reserva. Diseñé y desarrollé producto, UX/UI, front-end, back-end, arquitectura e infraestructura. Conecta reserva, agenda, clientes, profesionales, pagos y WhatsApp, utilizando las mismas reglas de disponibilidad en el panel, el enlace público y la conversación. Está en desarrollo y pruebas; los beneficios aún deben medirse en uso real."
+        "pt": "A Ordiny é meu projeto pessoal de SaaS para serviços agendados. Projetei e desenvolvi produto, UX/UI, front-end, back-end, arquitetura e infraestrutura. Ela conecta reserva, agenda, clientes, profissionais, pagamentos e WhatsApp, usando as mesmas regras de disponibilidade no painel, link público e conversa. Está publicada em produção e continua evoluindo; os benefícios ainda precisam ser medidos em uso real.",
+        "en": "Ordiny is my personal SaaS project for appointment-based services. I designed and developed the product, UX/UI, front-end, back-end, architecture and infrastructure. It connects bookings, calendars, customers, professionals, payments and WhatsApp, with shared availability rules across the dashboard, public link and conversation. It is live and continues to evolve; benefits still need to be measured in real use.",
+        "es": "Ordiny es mi proyecto personal de SaaS para servicios con reserva. Diseñé y desarrollé producto, UX/UI, front-end, back-end, arquitectura e infraestructura. Conecta reserva, agenda, clientes, profesionales, pagos y WhatsApp, utilizando las mismas reglas de disponibilidad en el panel, el enlace público y la conversación. Está en producción y sigue evolucionando; los beneficios aún deben medirse en uso real."
       },
       "links": [
         {
@@ -383,6 +383,12 @@
           "pt": "Conhecer a Ordiny",
           "en": "Discover Ordiny",
           "es": "Conocer Ordiny"
+        },
+        {
+          "url": "https://ordiny.app/",
+          "pt": "Abrir produto",
+          "en": "Open product",
+          "es": "Abrir producto"
         }
       ]
     },
@@ -718,7 +724,7 @@
       },
       "links": [
         {
-          "url": "https://www.dropbox.com/scl/fi/ag2grh2o8ok2djv4wdsnp/Fabiano_curr-culo_30.09.26.pdf?rlkey=2kc88bze079axuvsi5jbhr073&st=b02soaow&dl=0",
+          "url": "assets/docs/Fabiano_Antero_Curriculo_Product_Designer.pdf",
           "pt": "Abrir currículo",
           "en": "View résumé",
           "es": "Abrir currículum"
