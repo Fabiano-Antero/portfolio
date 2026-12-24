@@ -10,24 +10,24 @@ window.portfolioTranslations=[...(window.portfolioTranslations||[]),...[
     "Diseño productos financieros y SaaS, convirtiendo reglas complejas en experiencias claras. Conecto estrategia, UX/UI e ingeniería para llevar las decisiones a la práctica."
   ],
   [
-    "Três projetos, três desafios: operação de serviços, decisões financeiras e reserva de aulas.",
-    "Three projects, three challenges: service operations, financial decisions and class booking.",
-    "Tres proyectos, tres desafíos: operación de servicios, decisiones financieras y reserva de clases."
+    "Selecionei três projetos que envolvem gestão de serviços, decisões financeiras e reserva de aulas.",
+    "I selected three projects involving service management, financial decisions and class booking.",
+    "Seleccioné tres proyectos relacionados con la gestión de servicios, las decisiones financieras y la reserva de clases."
   ],
   [
-    "SaaS em produção: unifiquei reservas, atendimento e gestão em uma jornada com regras compartilhadas.",
-    "Live SaaS: I unified bookings, service and management through a journey with shared rules.",
-    "SaaS en producción: unifiqué reservas, atención y gestión en una experiencia con reglas compartidas."
+    "Unifiquei reservas, atendimento e gestão em um SaaS que já está em produção.",
+    "I unified bookings, customer service and management in a live SaaS product.",
+    "Unifiqué reservas, atención y gestión en un SaaS que ya está en producción."
   ],
   [
-    "Protótipo financeiro: decisões de antecipação e Pix com custo, destino e estados explícitos.",
-    "Financial prototype: advance and Pix decisions with explicit costs, destination and states.",
-    "Prototipo financiero: decisiones de anticipos y Pix con costes, destino y estados explícitos."
+    "Desenhei um protótipo financeiro que ajuda a entender custos, destinos e estados de antecipações e transações Pix.",
+    "I designed a financial prototype to clarify costs, destinations and statuses for advances and Pix transactions.",
+    "Diseñé un prototipo financiero para aclarar los costes, destinos y estados de los anticipos y las transacciones Pix."
   ],
   [
-    "Entrega de design para cliente: reserva, créditos, regras de cancelamento e sistema visual compartilhado.",
-    "Client design delivery: booking, credits, cancellation rules and a shared visual system.",
-    "Entrega de diseño para cliente: reservas, créditos, reglas de cancelación y sistema visual compartido."
+    "Desenhei a experiência de reserva de aulas, créditos e cancelamentos com um sistema visual compartilhado.",
+    "I designed the class booking, credit and cancellation experience with a shared visual system.",
+    "Diseñé la experiencia de reserva de clases, créditos y cancelaciones con un sistema visual compartido."
   ],
   [
     "Como tomei decisões na Ordiny.",
@@ -105,9 +105,9 @@ window.portfolioTranslations=[...(window.portfolioTranslations||[]),...[
     "En Dadoteca diseñé soluciones de BI, investigué con stakeholders, validé propuestas con Producto y participé en la gobernanza de sistemas de diseño y ciclos de feedback con usuarios e Ingeniería."
   ],
   [
-    "SaaS em produção: unifiquei reservas, atendimento e gestão em uma jornada com regras compartilhadas.",
-    "Live SaaS: I unified bookings, service and management through a journey with shared rules.",
-    "SaaS en producción: unifiqué reservas, atención y gestión en una experiencia con reglas compartidas."
+    "Unifiquei reservas, atendimento e gestão em um SaaS que já está em produção.",
+    "I unified bookings, customer service and management in a live SaaS product.",
+    "Unifiqué reservas, atención y gestión en un SaaS que ya está en producción."
   ],
   [
     "PROJETO PESSOAL / SAAS / EM PRODUÇÃO",
@@ -135,9 +135,9 @@ window.portfolioTranslations=[...(window.portfolioTranslations||[]),...[
     "Pago dirigido a la cuenta del establecimiento mediante el proveedor integrado, separado de la suscripción de la plataforma."
   ],
   [
-    "O desafio: conectar reserva e operação.",
-    "The challenge: connecting booking and operations.",
-    "El desafío: conectar reservas y operación."
+    "Como conectar a reserva à operação.",
+    "Connecting bookings and operations.",
+    "Cómo conectar las reservas con la operación."
   ],
   [
     "O projeto partiu da hipótese de que registrar conversas, conferir horários e vincular pagamentos em ferramentas separadas cria retrabalho. A proposta conecta essas etapas e busca reduzir conflitos e tarefas manuais.",
@@ -170,9 +170,9 @@ window.portfolioTranslations=[...(window.portfolioTranslations||[]),...[
     "DECISIÓN DE PRODUCTO / FINANZAS"
   ],
   [
-    "Comissões: flexibilidade sem perder o controle.",
-    "Commissions: flexibility without losing control.",
-    "Comisiones: flexibilidad sin perder el control."
+    "Comissões flexíveis sem perder o controle.",
+    "Flexible commissions without losing control.",
+    "Comisiones flexibles sin perder el control."
   ],
   [
     "Cada negócio pode remunerar a equipe de uma forma. O desafio foi reunir as regras de comissão de serviços avulsos, pacotes, assinaturas e produtos em um só lugar.",
@@ -260,9 +260,9 @@ window.portfolioTranslations=[...(window.portfolioTranslations||[]),...[
     "Cómo voy a seguir los resultados."
   ],
   [
-    "Após o lançamento, a evolução do produto será orientada por três hipóteses de negócio: eficiência nas reservas, qualidade da automação e gestão de comissões.",
-    "After launch, product evolution will be guided by three business hypotheses: booking efficiency, automation quality and commission management.",
-    "Tras el lanzamiento, la evolución del producto se guiará por tres hipótesis de negocio: eficiencia de reservas, calidad de la automatización y gestión de comisiones."
+    "Com o produto em produção, vou avaliar a eficiência das reservas, a qualidade da automação e a gestão de comissões para orientar as próximas decisões.",
+    "With the product live, I will evaluate booking efficiency, automation quality and commission management to guide future decisions.",
+    "Con el producto en producción, evaluaré la eficiencia de las reservas, la calidad de la automatización y la gestión de comisiones para orientar las próximas decisiones."
   ],
   [
     "HIPÓTESE",

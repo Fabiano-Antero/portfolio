@@ -209,7 +209,7 @@ A seleção do cliente precisa se transformar em um atendimento que a unidade co
 Visão geral das etapas de agendamento e atendimento. As seções seguintes detalham as regras de cada fluxo.|Overview of booking and service delivery. The following sections explain the rules for each flow.|Vista general de las etapas de reserva y atención. Las siguientes secciones detallan las reglas de cada flujo.
 OPERAÇÃO|OPERATIONS|OPERACIÓN
 Uma unidade, diferentes papéis.|One location, different roles.|Una sucursal, diferentes roles.
-Organizei a operação por responsabilidade: proprietário, recepção e profissionais. O cliente agenda pelos canais públicos.|I organized operations by responsibility: owner, reception and professionals. Customers book through public channels.|Organicé la operación por responsabilidad: propietario, recepción y profesionales. El cliente reserva por los canales públicos.
+Organizei as responsabilidades entre o proprietário, a recepção e os profissionais. O cliente agenda pelos canais públicos.|I divided responsibilities among the owner, the reception team and professionals. Customers book through public channels.|Distribuí las responsabilidades entre el propietario, la recepción y los profesionales. El cliente reserva por los canales públicos.
 FRENTES DA OPERAÇÃO|AREAS OF OPERATION|ÁREAS DE LA OPERACIÓN
 Agenda + equipe|Calendar + team|Agenda + equipo
 Disponibilidade, status, reagendamentos e cancelamentos.|Availability, status, rescheduling and cancellations.|Disponibilidad, estados, cambios de fecha y cancelaciones.
@@ -334,16 +334,16 @@ Jornada financeira.|Financial journey.|Recorrido financiero.
 Protótipo de alta fidelidade e estudo de decisões.|High-fidelity prototype and a study of decisions.|Prototipo de alta fidelidad y estudio de decisiones.
 O pagamento demora.|Payment takes time.|El pago tarda.
 As despesas continuam.|Expenses continue.|Los gastos continúan.
-Entre concluir um frete e receber o pagamento, o motorista precisa manter a operação. O Cash Advance organiza esse intervalo: apresenta os recebíveis elegíveis, o custo da antecipação e o saldo disponível na conta.|Between completing a delivery and getting paid, drivers need to keep operating. Cash Advance supports this period by showing eligible receivables, advance costs and the available account balance.|Entre completar un transporte y recibir el pago, el transportista necesita seguir operando. Cash Advance organiza ese intervalo: presenta los pagos por cobrar elegibles, el coste del anticipo y el saldo disponible en la cuenta.
+Entre concluir um frete e receber o pagamento, o motorista precisa manter a operação. O Cash Advance ajuda nesse intervalo ao apresentar os recebíveis elegíveis, o custo da antecipação e o saldo disponível na conta.|Between completing a delivery and getting paid, drivers need to keep operating. Cash Advance supports this period by showing eligible receivables, advance costs and the available account balance.|Entre completar un transporte y recibir el pago, el transportista necesita seguir operando. Cash Advance ayuda durante ese intervalo al mostrar los cobros elegibles, el coste del anticipo y el saldo disponible en la cuenta.
 Escolher com clareza.|Choose with clarity.|Elegir con claridad.
-A antecipação precisa ser compreendida antes de ser solicitada: quanto custa, quanto entra e para onde o dinheiro vai.|An advance must be understood before it is requested: what it costs, how much is received and where the money goes.|El anticipo debe entenderse antes de solicitarlo: cuánto cuesta, cuánto se recibe y a dónde va el dinero.
+Antes de solicitar uma antecipação, o motorista precisa entender quanto ela custa, quanto vai receber e para onde o dinheiro será enviado.|Before requesting an advance, drivers need to understand its cost, how much they will receive and where the money will go.|Antes de solicitar un anticipo, el conductor necesita saber cuánto cuesta, cuánto recibirá y a dónde irá el dinero.
 DECISÃO / HOME|DECISION / HOME|DECISIÓN / INICIO
 Recebíveis e saldo disponível.|Receivables and available balance.|Cobros pendientes y saldo disponible.
 Recebíveis elegíveis ficam separados do saldo disponível na conta. Essa hierarquia evita apresentar o valor que pode ser antecipado como dinheiro já liberado.|Eligible receivables are separate from the available account balance. This hierarchy avoids presenting a potential advance as money already released.|Los pagos por cobrar elegibles se separan del saldo disponible en la cuenta. Esta jerarquía evita presentar el importe que puede anticiparse como dinero ya disponible.
 PESQUISA|RESEARCH|INVESTIGACIÓN
 Custo, prazo e segurança|Cost, timing and security|Coste, plazo y seguridad
 orientam a escolha.|guide the choice.|orientan la elección.
-Usei os critérios registrados no questionário para orientar o desenho da experiência: apresentar o custo com clareza, organizar as etapas e tornar o acompanhamento da solicitação visível.|I used the criteria recorded in the questionnaire to guide the experience design: show fees clearly, organize the steps and make request tracking visible.|Utilicé los criterios registrados en el cuestionario para orientar el diseño de la experiencia: presentar el coste con claridad, organizar las etapas y hacer visible el seguimiento de la solicitud.
+Com base nos critérios do questionário, priorizei a clareza dos custos, a organização das etapas e a visibilidade do andamento da solicitação.|Based on the questionnaire criteria, I prioritized clear costs, organized steps and visible request progress.|A partir de los criterios del cuestionario, prioricé la claridad de los costes, la organización de las etapas y la visibilidad del progreso de la solicitud.
 Taxas competitivas|Competitive fees|Comisiones competitivas
 Rapidez|Speed|Rapidez
 Segurança|Security|Seguridad
@@ -494,7 +494,7 @@ Agenda, lista de espera e reagendamento acompanham mudanças na rotina sem obrig
 PERFIL E CRITÉRIOS|PROFILE AND CRITERIA|PERFIL Y CRITERIOS
 Um treino que cabe|Training that fits|Un entrenamiento que encaja
 na rotina.|your routine.|en tu rutina.
-Milla é o perfil de referência da proposta: uma pessoa que concilia trabalho e treino, procura horários compatíveis e precisa entender as condições antes de reservar.|Milla is the reference profile for the proposal: someone who balances work and training, looks for compatible times and needs to understand the conditions before booking.|Milla es el perfil de referencia de la propuesta: una persona que combina trabajo y entrenamiento, busca horarios compatibles y necesita entender las condiciones antes de reservar.
+Milla representa o perfil de quem concilia trabalho e treino, busca horários compatíveis e precisa entender as condições antes de reservar.|Milla represents someone balancing work and training, looking for suitable times and needing to understand the conditions before booking.|Milla representa a quien combina trabajo y entrenamiento, busca horarios compatibles y necesita entender las condiciones antes de reservar.
 NECESSIDADE|NEED|NECESIDAD
 Encontrar o que cabe na semana.|Find what fits into the week.|Encontrar lo que encaja en la semana.
 Consultar dia, horário e disponibilidade na mesma leitura, com filtros que ajudam a reduzir as opções.|Read the day, time and availability together, with filters that help narrow down the options.|Consultar día, horario y disponibilidad en la misma vista, con filtros que ayudan a reducir las opciones.
