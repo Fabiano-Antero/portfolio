@@ -8,6 +8,8 @@ const drawings={
  pagamentos:'<path d="M5 3h14v18l-3-2-4 2-4-2-3 2V3Z"/><path d="M15 8h-4a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H9m3-10v12"/>',
  conversas:'<path d="M14 15H7l-4 3V7a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3Z"/><path d="M8 18h9l4 3V11M7 8h7m-7 3h4"/>',
  construcao:'<path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 10v10M3 7l9 5 9-5M7.5 4.5l9 5v4"/>',
+ comissoes:'<circle cx="8" cy="6.5" r="3"/><path d="M2.5 20v-2.5A5.5 5.5 0 0 1 8 12a5.4 5.4 0 0 1 3.2 1"/><circle cx="17" cy="16" r="5"/><path d="M18.5 14h-2a1 1 0 0 0 0 2h1a1 1 0 0 1 0 2h-2M17 13v6"/>',
+ validacao:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m7.5 10.5 2 2 4-4m2 7 5.5 5.5"/>',
  entrega:'<path d="M13 21H4V5h4m8 0h4v7"/><rect x="8" y="3" width="8" height="4" rx="1.5"/><path d="M8 11h7m-7 4h3m4 3 2 2 5-6"/>',
  pesquisa:'<circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6M7 11l2-3 3 2 2-4"/>',
  antecipacao:'<circle cx="9" cy="14" r="7"/><path d="M11 11H8a1.5 1.5 0 0 0 0 3h2a1.5 1.5 0 0 1 0 3H7m2-8v10m8-10V3m-3 3 3-3 3 3"/>',
